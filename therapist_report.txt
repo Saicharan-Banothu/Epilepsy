@@ -1,0 +1,124 @@
+Therapist Longitudinal Report
+=========================================================
+This report tracks the child's cognitive performance over multiple gameplay sessions.
+
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 75.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 75.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session Past Session (Unknown Date):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: N/A seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------
+Session 9 (2026-06-19):
+  - Overall Accuracy: 100.0%
+  - Average Response Time: 1.5 seconds
+  - Possible Absence Events (Lapses > 8s): 0
+  - Platform Falls: 0
+----------------------------------------

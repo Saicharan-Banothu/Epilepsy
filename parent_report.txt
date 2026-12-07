@@ -1,0 +1,8 @@
+Cognitive Adventure - Parent Report
+=================================
+Date: 2026-07-11 19:36
+Accuracy: 100.0%
+Avg Response Time: 5.6s
+Total Coins: 781
+Insight Stars: 11
+Level Reached: 7

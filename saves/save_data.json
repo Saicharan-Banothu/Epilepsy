@@ -1,0 +1,61 @@
+{
+    "total_coins": 21,
+    "insight_stars": 3,
+    "exp": 0,
+    "level": 1,
+    "unlocked_worlds": {
+        "1": [
+            0
+        ]
+    },
+    "unlocked_stages": {
+        "1-0": [
+            0
+        ]
+    },
+    "owned_items": [
+        "default"
+    ],
+    "equipped_color": "default",
+    "equipped_hat": "none",
+    "equipped_glasses": "none",
+    "history_log": [
+        {
+            "acc": 100.0,
+            "fails": 0,
+            "idle": 79.59654378890991,
+            "coins": 21
+        }
+    ],
+    "vol_music": 0.5,
+    "vol_sfx": 0.5,
+    "missions": {
+        "coins": {
+            "type": "coins",
+            "target": 50,
+            "progress": 0,
+            "completed": false
+        },
+        "stars": {
+            "type": "stars",
+            "target": 2,
+            "progress": 0,
+            "completed": false
+        },
+        "questions": {
+            "type": "questions",
+            "target": 8,
+            "progress": 0,
+            "completed": false
+        }
+    },
+    "cognitive_profile": {
+        "attention": 25,
+        "memory": 65,
+        "emotion": 65,
+        "reaction": 35,
+        "risk_level": "Moderate"
+    },
+    "apriori_rules": [],
+    "survey_completed": true
+}
