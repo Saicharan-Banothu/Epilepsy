@@ -11,3 +11,17 @@ __pycache__/
 # OS / Editor artifacts
 .DS_Store
 Thumbs.db
+
+# Cognitive Adventure v2
+cognitive_adventure/userdata/
+cognitive_adventure/build/
+node_modules/
+
+# cloud save: local test cloud data and the real Google / Firebase settings
+cognitive_adventure/mock_cloud/
+cognitive_adventure/cloud_config.json
+google_oauth_client.json
+client_secret*.json
+
+# Android build output
+dist/

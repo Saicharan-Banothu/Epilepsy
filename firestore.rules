@@ -1,0 +1,49 @@
+rules_version = '2';
+
+// Cognitive Adventure - cloud save security rules.
+// Each family (one parent/guardian Google account) owns a private space under users/{uid}.
+// Nobody else - not other families, not anonymous visitors - can read or write it.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedInAs(uid) {
+      return request.auth != null
+          && request.auth.uid == uid
+          && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+
+    // family record: consent given by the parent, deletion markers
+    function validFamily(d) {
+      return d.keys().hasOnly(['consent', 'erased_at', 'removed'])
+          && (!('removed' in d) || d.removed is map);
+    }
+
+    // one child's journey: small summary for profile cards + the packed save
+    function validChild(d, childId) {
+      return d.keys().hasOnly(['schema', 'rev', 'updated', 'device', 'app', 'summary', 'data', 'size'])
+          && d.keys().hasAll(['schema', 'rev', 'updated', 'data'])
+          && d.schema is int
+          && d.rev is int && d.rev >= 1
+          && d.data is string && d.data.size() <= 950000
+          && (!('summary' in d) || d.summary is map)
+          && childId.matches('c[0-9a-f]{11}')
+          // optimistic concurrency: every upload must build on the newest cloud version
+          && (resource == null || d.rev == resource.data.rev + 1);
+    }
+
+    match /users/{uid} {
+      allow read, delete: if signedInAs(uid);
+      allow create, update: if signedInAs(uid) && validFamily(request.resource.data);
+
+      match /children/{childId} {
+        allow read, delete: if signedInAs(uid);
+        allow create, update: if signedInAs(uid) && validChild(request.resource.data, childId);
+      }
+    }
+
+    // everything else is closed
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

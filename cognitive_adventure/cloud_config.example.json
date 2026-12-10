@@ -1,0 +1,22 @@
+{
+  "_readme": "Copy to cloud_config.json (or let tools/build_apk.py fill it from google_oauth_client.json). See SETUP_CLOUD.md. Installed-app client secrets are not real secrets (Google says so), but keep this file out of public repositories anyway.",
+  "backend": "gdrive",
+  "google": {
+    "desktop_client_id": "000000000000-xxxxxxxxxxxxxxxx.apps.googleusercontent.com",
+    "desktop_client_secret": "GOCSPX-xxxxxxxxxxxxxxxxxxxxxxxx",
+    "web_client_id": "000000000000-yyyyyyyyyyyyyyyy.apps.googleusercontent.com (optional, web version only)"
+  },
+  "_firebase_alternative": {
+    "backend": "firebase",
+    "firebase": {
+      "apiKey": "AIza...",
+      "authDomain": "your-project.firebaseapp.com",
+      "projectId": "your-project",
+      "appId": "1:000:web:000"
+    },
+    "desktop_oauth": {
+      "client_id": "...",
+      "client_secret": "..."
+    }
+  }
+}

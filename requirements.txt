@@ -1,2 +1,10 @@
-pygame>=2.5.0
-pywin32>=306; sys_platform == 'win32'
+# Runtime (desktop). The web/Android build runs the same code on pygame-ce in the browser.
+pygame-ce>=2.5.0
+pywin32>=306; sys_platform == 'win32'   # optional: Windows text-to-speech
+
+# Developer tools (building the web version / regenerating assets / tests)
+pygbag==0.9.3
+numpy
+scipy
+soundfile
+fonttools
